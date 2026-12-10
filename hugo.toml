@@ -1,4 +1,3 @@
 baseURL = 'https://ocelotzin.github.io/'
-locale = 'es-mx'
 title = 'Ocelotzin'
 theme = 'hugo-bearcub'
